@@ -1,0 +1,7 @@
+# AI Agent dependencies
+langchain==0.1.0
+langgraph==0.0.20
+openai==1.6.1
+anthropic==0.8.1
+chromadb==0.4.22
+tiktoken==0.5.2

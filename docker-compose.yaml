@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:14
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./streamlit:/app/streamlit
+      - ./src:/app/src
+    environment:
+      - PYTHONPATH=/app
+    env_file:
+      - .env
+
+volumes:
+  postgres_data:

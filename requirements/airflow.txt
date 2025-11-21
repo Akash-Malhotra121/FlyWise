@@ -1,0 +1,6 @@
+# Airflow specific dependencies
+apache-airflow==2.8.0
+apache-airflow-providers-snowflake==5.1.0
+apache-airflow-providers-email==1.0.0
+apache-airflow-providers-http==4.7.0
+apache-airflow-providers-slack==8.0.0
