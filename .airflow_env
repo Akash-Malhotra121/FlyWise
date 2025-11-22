@@ -1,0 +1,4 @@
+export AIRFLOW_HOME=/Users/akashmalhotra/flywise/airflow
+export AIRFLOW__DATABASE__SQL_ALCHEMY_CONN=sqlite:////Users/akashmalhotra/flywise/airflow/airflow.db
+export AIRFLOW__CORE__EXECUTOR=SequentialExecutor
+export AIRFLOW__CORE__LOAD_EXAMPLES=False
